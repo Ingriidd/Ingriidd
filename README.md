@@ -2,6 +2,11 @@
   <img src="assets/header.svg" width="100%" alt="Ingrid Moreira — Engenharia da Computação, estagiária na Sympla, construindo o PetCare"/>
 </p>
 
+<p align="center">
+  <b>Desenvolvedora mobile em formação</b> · React Native · TypeScript · Expo · Java<br/>
+  Engenharia da Computação · Belo Horizonte, MG · construindo o <b>PetCare</b> 🐾
+</p>
+
 <img src="assets/titles/sobre.svg" width="100%" alt="sobre mim"/>
 
 <p align="center">
@@ -36,4 +41,8 @@
 
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="Obrigada pela visita!"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Ingriidd&label=visitas%20no%20perfil&color=ff7ab2&style=flat-square" alt="Contador de visitas do perfil"/>
 </p>
