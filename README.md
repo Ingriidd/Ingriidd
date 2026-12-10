@@ -22,7 +22,7 @@
 <img src="assets/titles/projetos.svg" width="100%" alt="projetos"/>
 
 <p align="center">
-  <img src="assets/projects/petcare.svg" width="100%" alt="PetCare — app mobile para gerenciar a rotina e os cuidados dos pets. Em desenvolvimento."/>
+  <a href="https://github.com/Ingriidd/PetCare"><img src="assets/projects/petcare.svg" width="100%" alt="PetCare — app mobile para gerenciar a rotina e os cuidados dos pets. Em desenvolvimento."/></a>
 </p>
 
 <img src="assets/titles/contato.svg" width="100%" alt="contato"/>
