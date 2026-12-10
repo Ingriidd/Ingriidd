@@ -25,11 +25,6 @@
   <img src="assets/projects/petcare.svg" width="100%" alt="PetCare — app mobile para gerenciar a rotina e os cuidados dos pets. Em desenvolvimento."/>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Ingriidd/Pizzaria"><img src="assets/projects/pizzaria.svg" width="49%" alt="Pizzaria — sistema de pedidos em Java"/></a>
-  <a href="https://github.com/Ingriidd/Vendas-Online"><img src="assets/projects/vendas-online.svg" width="49%" alt="Vendas Online — gestão de vendas e estoque em Java"/></a>
-</p>
-
 <img src="assets/titles/contato.svg" width="100%" alt="contato"/>
 
 <p align="center">
